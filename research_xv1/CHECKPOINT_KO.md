@@ -44,7 +44,8 @@
 - 데이터 13개 sha256 모두 MANIFEST 와 일치.
 - 자체 시험: t_xeng_parity, t_design_acct, m_checks --dry2014 (DRY RUN PASS), t_old_end 통과 (exit 0).
 - t_batch_dry: 처음 실행에서 GUARDS FAIL. 원인은 **시험 코드 결함**: 14번의 `Bomb` 객체는 출력 검사 앞쪽의 형식 검사에서 'value of type Bomb' 무효로 걸러져(올바른 규칙) 메모리 부족 경로에 닿을 수 없었음. 시험만 고쳐 `_norm` 안의 `np.asarray` 가 심어 둔 배열에서 MemoryError 를 내도록 함. 평가기(xv1.py)와 96개 구성 해시(`3abe326c7b3fecf4` / `8a8db77e2cb9544f`)는 그대로. 수정 후 GUARDS OK (exit 0).
-- t_g3_synth: 컨테이너가 두 번 재시작되어(10:50Z, 16:05Z 무렵) 두 번 다 끝나기 전에 끊김. 재실행 필요.
+- t_g3_synth: 컨테이너 재시작으로 두 번 끊긴 뒤 세 번째(고정 사본 792fe0b) 에서 exit 0, 3365초, EXPECTED VERDICTS OK.
+- **결론: 자체 시험 6종 모두 통과 (2026-12-10 21:20Z).** 다음 단계: 등록.
 
 ## 4-1. 보조 도구 (`research_xv1/tools/`)
 
