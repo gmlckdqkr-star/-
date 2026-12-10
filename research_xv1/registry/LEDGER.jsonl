@@ -2,3 +2,16 @@
 {"kind": "checks", "passed": true, "env": "c3589db9f57d01a3", "detail": {"script": "m_checks.py"}, "script_sha256": "b205b209baf37fc8e6557d44873653df987fe530e76c3a0b31c7756b0ab79625", "ts": "2026-12-10T21:22:55Z", "prev": "f53d6438509efeac"}
 {"kind": "reference_table", "cfg": "REF", "set": "design+weak", "ts": "2026-12-10T21:25:56Z", "prev": "74c5617f0d4a2907"}
 {"kind": "batch", "batch": 1, "sha256": "3afc32b6079825b023bd9bde748d722aff56e08ff64b40b8329ef23ef30e3791", "n": 96, "ts": "2026-12-10T21:27:27Z", "prev": "ff51e47ba2abb002"}
+{"kind": "score", "cfg": "9dc6543e932653b87608103b07eea5ddbb360b6661e24599fefbe57febb83914", "set": "design", "batch": 1, "ts": "2026-12-10T21:28:53Z", "prev": "c227ea23a7c02deb"}
+{"kind": "score", "cfg": "2617c16c609f228fc584804d853f733a665439f2c839d27b9cb6f1d099ed1db0", "set": "design", "batch": 1, "ts": "2026-12-10T21:29:34Z", "prev": "7f2dde8ff026f314"}
+{"kind": "score", "cfg": "f1802047156f85aa9e64351b3b0394be615b1333ef7b9318934178f9b9ad8b49", "set": "design", "batch": 1, "ts": "2026-12-10T21:30:09Z", "prev": "e4dcdd9495bd82db"}
+{"kind": "score", "cfg": "85ca45702839bdcfc465ad296f047f049ebec5ca7af0023b886dcabc3db30582", "set": "design", "batch": 1, "ts": "2026-12-10T21:30:46Z", "prev": "6829911c6a51e725"}
+{"kind": "score", "cfg": "c50dbd4a4d266c885a61edb8dfb0df4d527f2c30bb3605bf280eb2ca3d7d336f", "set": "design", "batch": 1, "ts": "2026-12-10T21:31:23Z", "prev": "40ea29bcbd578e7f"}
+{"kind": "score", "cfg": "4c5274f793e0e5fb92bd6812bf3fab252e830d79aa78168e01f65b452e357627", "set": "design", "batch": 1, "ts": "2026-12-10T21:32:01Z", "prev": "23595e7e4f0493c6"}
+{"kind": "score", "cfg": "9ed5cfed004354869db702a26bdc18a1ece1e8ae18cbf7707123cd1278db338a", "set": "design", "batch": 1, "ts": "2026-12-10T21:32:42Z", "prev": "2fee759f6131967b"}
+{"kind": "score", "cfg": "bd09770c9160adce2b044d7a7392574f72c45eedb66a10560f15991fdec02b8f", "set": "design", "batch": 1, "ts": "2026-12-10T21:33:23Z", "prev": "333b804390da1b9e"}
+{"kind": "score", "cfg": "8517194a0b7c74e6fef510472cffbfdc4822903c2f513b53a2b2b4cffcc8a879", "set": "design", "batch": 1, "ts": "2026-12-10T21:34:03Z", "prev": "8f72f5d0f42cec99"}
+{"kind": "score", "cfg": "759f4338e4edb8bc0386df77ecf587d98bf176122db311508fd15b9a48c11a75", "set": "design", "batch": 1, "ts": "2026-12-10T21:34:43Z", "prev": "173c1891da95241f"}
+{"kind": "score", "cfg": "1c216000f39cafdce5f29e637bf337f123aed1c2f0db6951c716e568356403d7", "set": "design", "batch": 1, "ts": "2026-12-10T21:35:24Z", "prev": "22e0e94ff0538c64"}
+{"kind": "score", "cfg": "7d827ba371b19c6426137821cf62ace3229225a099867189b8d6450fbe88d8c8", "set": "design", "batch": 1, "ts": "2026-12-10T21:36:05Z", "prev": "1065b06f6491fb68"}
+{"kind": "score", "cfg": "e5f99f45f2f108c29e1ce3d45b0e4b0001ac53bfdf0619077abc08ca37116a05", "set": "design", "batch": 1, "ts": "2026-12-10T21:36:44Z", "prev": "4ed975bec54edef4"}
