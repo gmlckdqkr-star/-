@@ -373,9 +373,18 @@ try: xv1._read_json(tmp + 'adir.json'); rj = False
 except OSError: rj = True
 R14 += [type(e14f) is MemoryError and e14f.args == () and e14f.__context__ is None, bare(e14g, 'output rule: planted in code that candidate code called') and 'passes_void' not in fr2,
         rj and xv1._read_json(tmp + 'cut.json') is None and xv1._read_json(tmp + 'nofile.json') is None]
-class Bomb:                                                       # v8 (last reading): an object whose conversion to an array runs out of memory, at the two other conversions of the output check, and the compile step
-    def __array__(self, *a, **k): raise MemoryError('Unable to allocate 1.00 GiB')
-e14h = err_of(lambda: xv1._call(outputs(dict(G=Bomb())), v8)); e14i = err_of(lambda: xv1._call(outputs(dict(up=Bomb())), v8))
+# v8 (last reading): out of memory at the two other conversions of the output check (G / Wt, the bands), and the compile step.
+# v8f (12-10): an object with its own __array__ never reaches a conversion (the type check before it voids it as 'value of type
+# ...', which is the right rule), so the planted error is raised by np.asarray itself when _norm converts a planted float array.
+real_asa = np.asarray; bombs = []
+def asa(a, *k, **kw):
+    if sys._getframe(1).f_code.co_name == '_norm' and any(a is b for b in bombs): raise MemoryError('Unable to allocate 1.00 GiB')
+    return real_asa(a, *k, **kw)
+def bomb_call(key, val):
+    bombs[:] = [val]; np.asarray = asa
+    try: return err_of(lambda: xv1._call(outputs({key: val}), v8))
+    finally: np.asarray = real_asa; bombs[:] = []
+e14h = bomb_call('G', np.zeros((v8.T, 1))); e14i = bomb_call('up', np.zeros(1))
 xv1.compile = nomem; e14j = err_of(lambda: xv1.Config('oomc', 'oomc', F, 'late', dict(hundreds=999))._code()); del xv1.compile
 R14 += [type(e) is MemoryError and e.args == () and e.__context__ is None for e in (e14h, e14i, e14j)]
 print('14 changed mapping of the view: %r | output rule without context: %r | stop by the operator: frames %s | %s' % (str(e14), str(e14b), fr, R14)); ok += R14

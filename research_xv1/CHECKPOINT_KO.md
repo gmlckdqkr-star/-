@@ -38,6 +38,14 @@
 - 15:27Z 시작, 실행 중. 끝나면 이 절을 갱신합니다. 갱신이 없으면 **미검증**으로 보고 3번을 다시 실행하세요.
 - 같은 컨테이너가 살아 있으면 로그는 `/tmp/xv1_logs/v8f/` (`summary.txt`), 시험에 쓴 고정 사본은 `/tmp/xv1_verify4/v8f/` 에 있습니다.
 
+## 4-2. 2026-12-10 재개 기록
+
+- 브랜치 `claude/project-thread-e01mcm` (5c8b4fc 에서 빨리감기). 새 가상환경: Python 3.13.18, numpy 2.5.5, numba 0.68.1, scipy 1.18.1, pandas 3.1.2, xlrd 2.0.2, PyYAML 6.0.4.
+- 데이터 13개 sha256 모두 MANIFEST 와 일치.
+- 자체 시험: t_xeng_parity, t_design_acct, m_checks --dry2014 (DRY RUN PASS), t_old_end 통과 (exit 0).
+- t_batch_dry: 처음 실행에서 GUARDS FAIL. 원인은 **시험 코드 결함**: 14번의 `Bomb` 객체는 출력 검사 앞쪽의 형식 검사에서 'value of type Bomb' 무효로 걸러져(올바른 규칙) 메모리 부족 경로에 닿을 수 없었음. 시험만 고쳐 `_norm` 안의 `np.asarray` 가 심어 둔 배열에서 MemoryError 를 내도록 함. 평가기(xv1.py)와 96개 구성 해시(`3abe326c7b3fecf4` / `8a8db77e2cb9544f`)는 그대로. 수정 후 GUARDS OK (exit 0).
+- t_g3_synth: 컨테이너가 두 번 재시작되어(10:50Z, 16:05Z 무렵) 두 번 다 끝나기 전에 끊김. 재실행 필요.
+
 ## 4-1. 보조 도구 (`research_xv1/tools/`)
 
 - `selftest.sh <고정 사본> <로그 폴더> <임시 폴더>`: 자체 시험 6종을 등록 환경으로 돌립니다. 실제로 쓴 실행 스크립트를 인자만 받도록 옮긴 것으로, 이 파일 자체는 아직 실행해 보지 않았습니다 (미검증).
