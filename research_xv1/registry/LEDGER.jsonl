@@ -97,3 +97,5 @@
 {"kind": "score", "cfg": "af1214b3d33df0c11e17e8f1d98c24e5826c1001e4fac1425bd817a1f51d7d5a", "set": "design", "batch": 1, "ts": "2026-12-11T07:26:45Z", "prev": "fef2f08de297d8d1"}
 {"kind": "score", "cfg": "902c008fb717f46ab7eb11212c9468d33345f40a57518082b4aeb9c9afd67792", "set": "design", "batch": 1, "ts": "2026-12-11T07:34:43Z", "prev": "f48aea0feec5f75f"}
 {"kind": "score", "cfg": "1810defc269beb098d83cdb79da43e68e01c69828476b9751783c1a9c6f45016", "set": "design", "batch": 1, "ts": "2026-12-11T07:42:27Z", "prev": "5da7ffc1abc5dca7"}
+{"kind": "restart", "cfg": "1810defc269beb098d83cdb79da43e68e01c69828476b9751783c1a9c6f45016", "batch": 1, "ts": "2026-12-11T11:22:20Z", "prev": "589d0deab5017007"}
+{"kind": "score", "cfg": "6d2338fbcc9a202c12d751a785a85b33283ff9cf07c956091b9fd643411d722d", "set": "design", "batch": 1, "ts": "2026-12-11T11:27:26Z", "prev": "91fcb321d9be6072"}
