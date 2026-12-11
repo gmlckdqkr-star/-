@@ -1,0 +1,7 @@
+SPX (np.float64(10.0), np.float64(-55.0)) PPUT (np.float64(7.0), np.float64(-42.0)) NDX(QQQ) (np.float64(12.7), np.float64(-83.0)) overlay ann mean -3.59%
+SPX 1.25 levered+puts (np.float64(7.3), np.float64(-51.0))  levered no puts (np.float64(10.9), np.float64(-65.0))
+NDX 1.25 levered+puts (np.float64(10.1), np.float64(-87.0))  levered no puts (np.float64(13.5), np.float64(-90.0))
+SPX 1.5 levered+puts (np.float64(7.5), np.float64(-62.0))  levered no puts (np.float64(11.4), np.float64(-73.0))
+NDX 1.5 levered+puts (np.float64(10.0), np.float64(-93.0))  levered no puts (np.float64(13.8), np.float64(-95.0))
+SPX 2.0 levered+puts (np.float64(7.4), np.float64(-78.0))  levered no puts (np.float64(11.8), np.float64(-88.0))
+NDX 2.0 levered+puts (np.float64(8.7), np.float64(-98.0))  levered no puts (np.float64(12.6), np.float64(-99.0))
