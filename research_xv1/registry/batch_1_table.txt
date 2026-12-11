@@ -1,0 +1,159 @@
+batch 1: 96 configurations, family-wise level 0.0250
+family                         name                   d      d*     te    p_fam   p*_fam  blk  span sub2   skew    ac1  abcd type     g0   advance
+SBC-CAP                        SBC_P2             +0.88   +0.84    2.1  0.26028  0.48641    1  2453    2  +2.07  -0.24  nYnY exposure n/a  
+SBC-CAP                        SBC_P1             +1.30   +1.22    3.7  0.28468  0.57158    1  2453    2  +0.74  -0.18  nYnY exposure n/a  
+SBC-CAP                        SBC_P5             +1.15   +1.08    3.7  0.48201  0.74287    1  2453    2  +0.83  -0.18  nYnY exposure n/a  
+PRX-QLD panic re-entry         PRXQ_P2            +1.08   +0.95    3.8  0.55793  0.71665    1  2962    2  +5.09  +0.06  nYnY exposure n/a  
+PRX-SOXL panic sleeve          PRXS_P4            +2.57   +2.31    7.8  0.61483  0.66278    2  2962    2  +2.68  +0.49  nYnY exposure n/a   shape!
+CHIP-LEAD-12M                  CHIP_P2            +4.36   +4.73   11.8  0.66792  0.55633    3  2594    0  +3.31  +0.37  YYnY exposure n/a   shape!
+CHIP-LEAD-12M                  CHIP_P6            +2.79   +3.05    8.7  0.67396  0.63871    4  4458    2  +2.43  +0.51  YnnY exposure n/a   shape!
+PRX-SOXL panic sleeve          PRXS_P1            +1.02   +0.82    4.4  0.67626  0.87715    1  2962    2  +4.37  +0.26  nYnY exposure n/a   shape!
+CHIP-LEAD-12M                  CHIP_P5            +2.46   +2.64    8.8  0.67764  0.68135    3  2594    0  +2.67  +0.45  YYnY exposure n/a   shape!
+CHIP-LEAD-12M                  CHIP_P1            +3.10   +3.28    8.2  0.68011  0.60934    3  2594    0  +3.56  +0.37  YYnY exposure n/a   shape!
+MIDTERM-ADD                    MID_P1             +2.47   +2.01    9.6  0.71303  0.85719    2  4135    1  +4.10  +0.25  nYnY exposure n/a   shape!
+MIDTERM-ADD                    MID_P4             +1.42   +1.16    5.1  0.72041  0.85535    2  4135    1  +4.06  +0.26  nYnY exposure n/a   shape!
+MIDTERM-ADD                    MID_P6             +1.79   +1.46    6.5  0.73859  0.86734    2  4135    1  +4.23  +0.27  nYnY exposure n/a   shape!
+PRX-QLD panic re-entry         PRXQ_P4            +0.90   +0.79    3.1  0.80592  0.87822    1  1995    0  +5.74  +0.08  nYnY exposure n/a  
+PRX-QLD panic re-entry         PRXQ_P1            +0.60   +0.53    2.7  0.81702  0.88118    1  2962    2  +5.49  +0.01  nYnY exposure n/a  
+MIDTERM-ADD                    MID_P5             +2.29   +1.84    9.6  0.82123  0.90841    2  4135    0  +4.20  +0.26  nYnY exposure n/a   shape!
+fast-crash bridge              FCB_TQQQ_20        +1.72   +1.46    4.3  0.85400  0.90109    4  4163    5  +3.36  -0.01  YYnY exposure n/a  
+SBC-CAP                        SBC_P4             +0.72   +0.66    3.4  0.91235  0.96263    1  2453    1  -0.46  -0.20  nYnY exposure n/a  
+MIDTERM-ADD                    MID_P3             +2.64   +2.32    6.6  0.92005  0.94291    2  4108    1  +5.88  +0.40  nYnY exposure n/a   shape!
+PRX-SOXL panic sleeve          PRXS_P3            +1.34   +1.06    6.7  0.92597  0.97065    1  2962    0  +5.99  -0.06  nYnY exposure n/a  
+PRX-QLD panic re-entry         PRXQ_P3            +0.49   +0.43    2.2  0.92692  0.95073    1  1995    0  +6.29  +0.03  nYnY exposure n/a  
+IVV equity-IV veto             IVV_P1             +0.77   +0.72    3.5  0.94418  0.97944    1  2453    2  +0.88  -0.20  nYnY exposure req  
+IVV equity-IV veto             IVV_P2             +0.81   +0.76    3.4  0.94579  0.97571    1  2453    2  +1.11  +0.04  nYnY exposure req  
+MIDTERM-ADD                    MID_P2             +2.43   +1.83   11.2  0.96391  0.98413    2  4135    1  +2.74  -0.08  nYnY exposure n/a  
+PRX-SOXL panic sleeve          PRXS_P2            +1.19   +0.90    6.8  0.96737  0.98931    1  2962    2  +5.75  -0.05  nYnY exposure n/a  
+fast-crash bridge              FCB_SOXL_20        +1.56   +1.28    5.5  0.96847  0.98048    4  4163    5  +5.73  -0.04  YYnY exposure n/a  
+SBC-CAP                        SBC_P3             +0.75   +0.70    3.7  0.97848  0.98848    2  2687    3  +0.44  -0.07  nYnY exposure n/a  
+CHIP-LEAD-12M                  CHIP_P3            +2.64   +3.13    9.3  0.98252  0.95507    6  4230    5  +1.87  +0.15  YnnY exposure n/a  
+fast-crash bridge              FCB_LOSER_20       +1.40   +1.16    5.1  0.98650  0.99037    4  4163    3  +5.12  -0.10  YYnY exposure n/a  
+Gated TMF fill                 TMF_P3             +1.31   +0.15    5.9  0.99520  0.99999    3  3122    5  +2.41  -0.24  YYnY exposure n/a  
+fast-crash bridge              FCB_TQQQ_25        +0.66   +0.56    3.3  0.99671  0.99740    3  4159    2  +2.91  +0.06  nYnY exposure n/a  
+Gated TMF fill                 TMF_P5             +3.76   +2.13   15.2  0.99689  0.99945    3  3122    4  +1.16  -0.43  YYnY exposure n/a  
+Gated TMF fill                 TMF_P6             +1.25   -0.30    6.2  0.99709  1.00000    6  4312   10  +2.09  -0.22  YYnY exposure n/a  
+Gated TMF fill                 TMF_P1             +3.10   +0.75   16.1  0.99839  0.99999    3  3122    5  +2.11  -0.31  YYnY exposure n/a  
+SOXL staged crash bridge       SSB_A_10           +0.36   +0.35    2.2  0.99900  0.99856    4  3116    2  +1.92  +0.00  nYnY exposure n/a  
+panic-peak bridge              PPB_SOXL_115       +0.67   +0.50    3.7  0.99922  0.99951    1  2003    2  +3.71  -0.08  nYnY exposure n/a  
+panic-peak bridge              PPB_SOXL_125       +0.67   +0.50    3.7  0.99922  0.99951    1  2003    2  +3.71  -0.08  nYnY exposure n/a  
+Gated TMF fill                 TMF_P2             +1.45   +0.09    9.4  0.99932  1.00000    3  3122    5  +2.39  -0.20  YYnY exposure n/a  
+SOXL staged crash bridge       SSB_A_20           +0.61   +0.59    3.8  0.99955  0.99918    4  3122    2  +0.99  -0.25  nYnY exposure n/a  
+FCR fast-crash floor           FCR_P4             +0.98   +1.06    7.0  0.99965  0.99861    3  4173    0  -0.49  -0.10  nYnY exposure req  
+IVV equity-IV veto             IVV_P3             +0.35   +0.30    3.6  0.99977  0.99980    2  2687    4  +0.39  -0.08  nYnY exposure req  
+Gated TMF fill                 TMF_P4             +1.97   -1.05   16.8  0.99990  1.00000    6  4312   10  +1.77  -0.28  YYnY exposure n/a  
+CHIP-LEAD-12M                  CHIP_P4            +0.67   +0.75    3.5  0.99996  0.99965    2  2594    0  +4.10  +0.05  nYnY exposure n/a  
+SOXL staged crash bridge       SSB_A_30           +0.44   +0.68    5.7  0.99998  0.99951    4  3122    2  +1.23  -0.07  nYnn exposure n/a  
+barbell always-held            BB_A_yearly_10     +0.17   +0.34    8.5  1.00000  0.99998    7  4513   22  -0.60  +0.11  nYnn exposure n/a  
+hold-to-cycle-top              HCT_USD            +0.16   +0.23    4.8  1.00000  0.99999    4  4513    6  -1.51  -0.29  nYnn exposure n/a   shape!
+FCR fast-crash floor           FCR_P1             +0.15   +0.20    5.8  1.00000  0.99999    3  4173    0  -2.49  -0.19  nYnY exposure req   shape!
+FCR fast-crash floor           FCR_P2             +0.15   +0.20    5.8  1.00000  0.99999    3  4173    0  -2.49  -0.19  nYnY exposure req   shape!
+FCR fast-crash floor           FCR_P3             +0.15   +0.20    5.8  1.00000  0.99999    3  4173    0  -2.49  -0.19  nYnY exposure req   shape!
+fast-crash bridge              FCB_LOSER_25       +0.12   +0.03    3.2  1.00000  1.00000    2  4159    1  +2.66  -0.32  nYnn exposure n/a  
+QQQAGREE                       QQQAGREE_C1        +0.06   +0.04    1.5  1.00000  1.00000    0  3522    1  -1.45  +0.19  nYnn exposure n/a   shape!
+SBC-CAP                        SBC_P6             +0.05   +0.25    6.8  1.00000  0.99999    3  4513    4  -1.23  +0.04  nYnn exposure n/a   shape!
+panic-peak bridge              PPB_TQQQ_115       -0.00   -0.13    2.8  1.00000  1.00000    1  2003    2  +3.17  +0.10  nYnn exposure n/a  
+panic-peak bridge              PPB_TQQQ_125       -0.00   -0.13    2.8  1.00000  1.00000    1  2003    2  +3.17  +0.10  nYnn exposure n/a  
+fast-crash bridge              FCB_SOXL_25        -0.01   -0.12    3.9  1.00000  1.00000    3  4159    2  +1.97  -0.03  nYnY exposure n/a  
+barbell always-held            BB_A_yearly_05     -0.08   -0.05    5.0  1.00000  1.00000    7  4513   22  -0.81  -0.04  nYnn exposure n/a  
+QQQAGREE                       QQQAGREE_C2        -0.09   -0.12    2.6  1.00000  1.00000    0  3522    1  -5.30  +0.13  nYnn exposure n/a   shape!
+barbell always-held            BB_A_skim_05       -0.14   -0.14    0.4  1.00000  1.00000    1  3818    0  -3.51  +0.01  nYnn exposure n/a   shape!
+PGC post-gain cut              PGC_P5             -0.18   +0.12    5.4  1.00000  0.99999    5  4009    2  -1.25  -0.01  nYnn exposure req   shape!
+barbell trend-held             BB_T_skim_10       -0.25   -0.02    4.0  1.00000  1.00000    7  4505   20  +0.17  +0.17  nnnn exposure n/a  
+SOXL staged crash bridge       SSB_B_10           -0.26   -0.24    2.7  1.00000  1.00000    3  3122    0  -1.16  -0.40  nYnn exposure n/a   shape!
+hold-to-cycle-top              HCT_SOXL           -0.26   -0.29    5.3  1.00000  1.00000    4  4513    6  -2.09  -0.14  nYnn exposure n/a   shape!
+SOXL staged crash bridge       SSB_B_30           -0.35   -0.37    6.1  1.00000  1.00000    3  3122    0  -1.19  -0.10  nYnn exposure n/a   shape!
+SOXL staged crash bridge       SSB_B_20           -0.40   -0.39    4.5  1.00000  1.00000    3  3122    0  -2.32  -0.36  nYnn exposure n/a   shape!
+barbell always-held            BB_A_skim_30       -0.43   -0.41    2.3  1.00000  1.00000    3  4513    6  -0.63  -0.08  nYnn exposure n/a  
+barbell always-held            BB_A_yearly_20     -0.50   +0.89   15.8  1.00000  0.99985    7  4513   22  -0.65  +0.02  nYnn exposure n/a  
+barbell trend-held             BB_T_band_10       -0.51   -0.25    4.2  1.00000  1.00000    7  4505   20  -0.12  +0.11  nnnn exposure n/a  
+QQQAGREE                       QQQAGREE_C4        -0.52   -0.40    4.1  1.00000  1.00000    3  4127    3  +0.44  -0.17  nnnn exposure n/a  
+barbell always-held            BB_A_skim_10       -0.53   -0.50    1.1  1.00000  1.00000    3  4513    4  -3.47  +0.06  nYnn exposure n/a   shape!
+barbell always-held            BB_A_skim_20       -0.53   -0.53    1.6  1.00000  1.00000    3  4513    5  -1.71  -0.13  nYnn exposure n/a   shape!
+QQQAGREE                       QQQAGREE_C3        -0.58   -0.44    3.8  1.00000  1.00000    3  4127    2  +0.60  -0.24  nnnn exposure n/a  
+PGC post-gain cut              PGC_P2             -0.75   -0.47    4.0  1.00000  1.00000    5  4050    3  +1.41  +0.03  nYnn exposure req  
+barbell trend-held             BB_T_band_20       -0.79   +0.06    8.0  1.00000  1.00000    7  4505   20  -0.07  +0.10  nnnn exposure n/a  
+AGREE4                         AGREE4_B3          -0.79   -0.85    2.5  1.00000  1.00000    4  4268    5  -2.41  -0.19  nnnn exposure n/a   shape!
+barbell always-held            BB_A_yearly_30     -0.80   +1.98   21.9  1.00000  0.99949    7  4513   22  -0.56  +0.01  nYnn exposure n/a  
+barbell trend-held             BB_T_skim_20       -0.80   +0.02    7.9  1.00000  1.00000    7  4505   20  -0.03  +0.13  nnnn exposure n/a  
+barbell always-held            BB_A_band_05       -0.82   -0.85    4.7  1.00000  1.00000    7  4513   22  -0.57  +0.09  nYnn exposure n/a  
+AGREE4                         AGREE4_B5          -1.05   -1.16    2.3  1.00000  1.00000    2  3522    3  -5.27  +0.33  nnnn exposure n/a   shape!
+AGREE4                         AGREE4_B1          -1.09   -1.18    4.3  1.00000  1.00000    4  4268    5  -2.87  -0.02  nnnn exposure n/a   shape!
+AGREE4                         AGREE4_B4          -1.25   -1.39    4.1  1.00000  1.00000    4  4269    5  -2.26  +0.03  nnnn exposure n/a   shape!
+SOXL crash-rebound sleeve      SOXLSL_S6          -1.28   -1.41    5.2  1.00000  1.00000    2  3110    0  -1.89  -0.04  nYnn exposure n/a   shape!
+PGC post-gain cut              PGC_P1             -1.37   -0.77    7.7  1.00000  1.00000    5  4050    3  +0.41  +0.12  nYnn exposure req  
+barbell always-held            BB_A_band_10       -1.40   -0.61    9.6  1.00000  1.00000    7  4513   22  -0.65  +0.05  nYnn exposure n/a  
+SOXL crash-rebound sleeve      SOXLSL_S5          -1.44   -1.51    5.3  1.00000  1.00000    2  3110    0  -1.39  -0.08  nYnn exposure n/a   shape!
+SOXL crash-rebound sleeve      SOXLSL_S1          -1.62   -1.80    6.7  1.00000  1.00000    2  3110    0  -1.13  -0.13  nYnn exposure n/a   shape!
+AGREE4                         AGREE4_B2          -1.73   -1.67    8.5  1.00000  1.00000    4  4268    8  -2.22  +0.10  nnnn exposure n/a   shape!
+SOXL crash-rebound sleeve      SOXLSL_S2          -1.93   -2.10    6.8  1.00000  1.00000    2  3110    0  -1.07  -0.16  nYnn exposure n/a   shape!
+PGC post-gain cut              PGC_P4             -2.52   -1.78    9.3  1.00000  1.00000    5  4057    3  -0.58  -0.11  nnnn exposure req  
+SOXL crash-rebound sleeve      SOXLSL_S3          -2.83   -2.32   10.2  1.00000  1.00000    4  4140    3  -0.34  -0.03  nYnn exposure n/a  
+SOXL crash-rebound sleeve      SOXLSL_S4          -2.87   -2.55    9.0  1.00000  1.00000    2  3122    0  -0.49  -0.08  nYnn exposure n/a  
+PGC post-gain cut              PGC_P3             -3.23   -2.01   10.5  1.00000  1.00000    5  4050    4  -0.20  +0.19  nYnn exposure req  
+barbell always-held            BB_A_band_20       -3.25   -0.82   18.3  1.00000  1.00000    7  4513   22  -0.37  +0.04  nYnn exposure n/a  
+barbell always-held            BB_A_band_30       -8.15   -1.42   27.0  1.00000  1.00000    7  4513   22  -0.36  -0.06  nYnn exposure n/a  
+PURELADDER                     LADDER_E3         -18.34  -13.31   27.7  1.00000  1.00000    7  4513   20  -0.91  -0.24  nYnn exposure n/a  
+PURELADDER                     LADDER_E1         -19.02  -12.70   32.7  1.00000  1.00000    7  4513   22  -0.64  -0.10  nnnn exposure n/a  
+PURELADDER                     LADDER_E2         -28.96   -7.91   45.6  1.00000  1.00000    7  4513   21  +0.10  +0.02  nYnn exposure n/a  
+sub2 = active 63-row sub-blocks in two typical design blocks; with fewer than 6 in the sealed blocks an opening can only return FAIL or INCONCLUSIVE
+shape! = d sub-block means (from T0 on) with skewness below -1.0 or lag-1 autocorrelation above 0.2: a G1 pass or a CONSISTENT verdict of such a configuration is reported with "error rate not controlled (skewed or autocorrelated differences)"
+d*: skewness / lag-1 autocorrelation / the same after the line on the holding difference (printed only, no rule), per configuration with a positive d*:
+  SBC_P2            +1.57  -0.21  -0.22
+  SBC_P1            +0.41  -0.17  -0.18
+  SBC_P5            +0.41  -0.15  -0.17
+  PRXQ_P2           +4.77  +0.09  -0.04
+  PRXS_P4           +1.71  +0.35  -0.19
+  CHIP_P2           +1.67  +0.07  -0.10
+  CHIP_P6           +0.95  +0.06  -0.08
+  PRXS_P1           +3.58  +0.21  -0.11
+  CHIP_P5           +1.01  +0.07  -0.08
+  CHIP_P1           +1.93  +0.08  -0.12
+  MID_P1            +3.79  +0.31  -0.30
+  MID_P4            +3.82  +0.31  -0.40
+  MID_P6            +4.02  +0.34  -0.34
+  PRXQ_P4           +5.37  +0.07  -0.06
+  PRXQ_P1           +5.11  +0.04  -0.05
+  MID_P5            +3.91  +0.32  -0.30
+  FCB_TQQQ_20       +3.41  -0.02  -0.00
+  SBC_P4            -0.46  -0.15  -0.17
+  MID_P3            +5.72  +0.41  +0.16
+  PRXS_P3           +5.24  -0.12  -0.16
+  PRXQ_P3           +5.87  +0.02  -0.07
+  IVV_P1            +0.39  -0.17  -0.18
+  IVV_P2            +0.59  +0.02  +0.02
+  MID_P2            +2.62  -0.05  -0.53
+  PRXS_P2           +4.83  -0.11  -0.15
+  FCB_SOXL_20       +5.63  -0.07  -0.03
+  SBC_P3            +0.08  -0.07  -0.09
+  CHIP_P3           +0.53  -0.11  -0.12
+  FCB_LOSER_20      +5.27  -0.12  -0.07
+  TMF_P3            +2.02  -0.26  -0.32
+  FCB_TQQQ_25       +2.87  +0.07  +0.09
+  TMF_P5            +0.88  -0.46  -0.51
+  TMF_P1            +1.73  -0.35  -0.39
+  SSB_A_10          +1.72  -0.01  +0.01
+  PPB_SOXL_115      +3.69  -0.11  +0.04
+  PPB_SOXL_125      +3.69  -0.11  +0.04
+  TMF_P2            +2.07  -0.22  -0.28
+  SSB_A_20          +0.85  -0.28  -0.25
+  FCR_P4            -0.47  -0.10  -0.10
+  IVV_P3            +0.02  -0.09  -0.11
+  CHIP_P4           +2.58  +0.01  +0.07
+  SSB_A_30          +1.34  -0.06  -0.09
+  BB_A_yearly_10    +2.52  -0.36  -0.38
+  HCT_USD           -2.65  -0.44  -0.46
+  FCR_P1            -2.38  -0.17  -0.17
+  FCR_P2            -2.38  -0.17  -0.17
+  FCR_P3            -2.38  -0.17  -0.17
+  FCB_LOSER_25      +2.93  -0.30  -0.26
+  QQQAGREE_C1       -1.05  +0.19  +0.18
+  SBC_P6            -0.46  -0.03  -0.09
+  PGC_P5            -1.35  +0.01  +0.02
+  BB_A_yearly_20    +0.29  -0.30  -0.39
+  BB_T_band_20      +0.98  -0.27  -0.27
+  BB_A_yearly_30    +1.57  -0.24  -0.35
+  BB_T_skim_20      +0.71  -0.28  -0.28
+configurations whose run was begun more than once (v8: after a stop, or again after an amendment; a result that follows a stop is reported with that fact): MID_P3 (started 2 times), PRXS_P3 (started 2 times), TMF_P1 (started 2 times)
+G1 passed: 0 of 96; void: 0; advancing: []
+### EXIT 0 1334s 2026-12-11T11:43:05Z
