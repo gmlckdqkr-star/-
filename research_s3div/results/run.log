@@ -1,0 +1,9 @@
+[    2s] style {'STAP': 0.214216, 'UTIL': 0.174139, 'HLTH': 0.037301, 'FIN': 0.223946, 'ENER': 0.095246, 'MANU': 0.108921, 'SHOP': 0.041494, 'TELE': 0.104738, 'TECH': 0.0} 0.9273699250434188 0.033642635953746655
+[   16s] P_RAW done
+[   25s] P_N1 done
+[   34s] P_C2 done
+[   46s] OLD_RAW done
+[   48s] REAL_RAW done
+[   50s] REAL_N1 done
+[   52s] REAL_C2 done
+[   52s] answer {'confirmed': [], 'conditional': [], 'pick': None, 'best_conditional': None}

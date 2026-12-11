@@ -1,0 +1,8 @@
+[  112s] P_RAW
+[  156s] P_N1
+[  195s] P_C2
+[  241s] OLD
+[  244s] REAL_RAW
+[  247s] REAL_N1
+[  251s] REAL_C2
+[  251s] answer {'confirmed': [], 'conditional': ['B04', 'B14'], 'pick': None, 'best_conditional': 'B04'}
